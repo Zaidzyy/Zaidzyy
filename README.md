@@ -71,6 +71,7 @@
 
 | Project | | | | Links |
 |---|:-:|:-:|:-:|---|
+| 🎙️ **[Broski](https://github.com/Zaidzyy/broski-site)** | **6,025**<br/><sub>tests</sub> | **0.7 s**<br/><sub>on-device speech round trip</sub> | **4-tier**<br/><sub>model routing</sub> | [GitHub](https://github.com/Zaidzyy/broski-site) · [Live](https://zaidzyy.github.io/broski-site/) |
 | 🔐 **[HackPit](https://github.com/Zaidzyy/HackPit)** | **2,700+**<br/><sub>techniques</sub> | **30+**<br/><sub>attack surfaces</sub> | **47k+**<br/><sub>exploit CVE index</sub> | [GitHub](https://github.com/Zaidzyy/HackPit) · [Live](https://zaidzyy.github.io/HackPit) |
 | 🤖 **[AI SOC Analyst L1](https://github.com/Zaidzyy/AI-SOC-Analyst-L1)** | **90**<br/><sub>n8n nodes</sub> | **&lt;2 min**<br/><sub>alert → report</sub> | **72**<br/><sub>incidents analyzed</sub> | [GitHub](https://github.com/Zaidzyy/AI-SOC-Analyst-L1) · [Live](https://zaidzyy.github.io/AI-SOC-Analyst-L1) |
 | 🧠 **[AIPCC](https://github.com/Zaidzyy/AIPCC)** | **0.0%**<br/><sub>hallucination</sub> | **100%**<br/><sub>grounding</sub> | **682**<br/><sub>tests in CI</sub> | [GitHub](https://github.com/Zaidzyy/AIPCC) · [Live](https://zaidzyy.github.io/AIPCC) |
@@ -79,7 +80,7 @@
 
 | | | |
 |:-:|:-:|:-:|
-| **5+**<br/><sub>projects shipped</sub> | **6**<br/><sub>industry certs — Anthropic, ISC2, Microsoft, Google, IBM</sub> | **1,000+**<br/><sub>tests in CI across the repos (conservative sum)</sub> |
+| **6+**<br/><sub>projects shipped</sub> | **6**<br/><sub>industry certs — Anthropic, ISC2, Microsoft, Google, IBM</sub> | **1,000+**<br/><sub>tests in CI across the repos (conservative sum)</sub> |
 
 </div>
 
